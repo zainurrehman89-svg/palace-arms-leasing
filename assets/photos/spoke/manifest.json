@@ -1,0 +1,82 @@
+[
+  {
+    "file": "spoke-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Model suite bedroom",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/01_The_Spoke_High_Res.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  },
+  {
+    "file": "spoke-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Model suite kitchen/dining",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/15_The_Spoke_High_Res.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  },
+  {
+    "file": "spoke-living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Model suite living room",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/03_The_Spoke_High_Res.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  },
+  {
+    "file": "spoke-gym.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Club APEX gym",
+    "kind": "unknown",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/f_auto,q_auto/v1792097108/website_uploads/08_-The-Spoke_Low-Res/08_-The-Spoke_Low-Res.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  },
+  {
+    "file": "spoke-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "The Cove outdoor pool",
+    "kind": "unknown",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/f_auto,q_auto/v1792097185/website_uploads/21_-The-Spoke_Low-Res/21_-The-Spoke_Low-Res.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  },
+  {
+    "file": "spoke-terrace.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Outdoor terrace",
+    "kind": "unknown",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/f_auto,q_auto/v1792097136/website_uploads/13_-The-Spoke_Low-Res/13_-The-Spoke_Low-Res.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  },
+  {
+    "file": "spoke-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Resident lounge",
+    "kind": "unknown",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/f_auto,q_auto/v1792097062/website_uploads/01_-The-Spoke_Low-Res/01_-The-Spoke_Low-Res.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  },
+  {
+    "file": "spoke-exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Building exterior (aerial, dusk)",
+    "kind": "unknown",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/f_auto,q_auto/v1792097207/website_uploads/25_-The-Spoke_Low-Res-1/25_-The-Spoke_Low-Res-1.jpg",
+    "page_url": "https://triconliving.com/apartment/the-spoke/",
+    "credit": "Tricon Living (The Spoke)"
+  }
+]

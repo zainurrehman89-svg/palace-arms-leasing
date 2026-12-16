@@ -1,0 +1,82 @@
+[
+  {
+    "file": "bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom with corner windows",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1632342029707_023.JPG",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  },
+  {
+    "file": "kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with built-in island and pendant lights",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1645650363843_008.jpg",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  },
+  {
+    "file": "living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living area with floor-to-ceiling windows",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1632342029686_012.JPG",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  },
+  {
+    "file": "amenity-fitness.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness facility",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1641824338279_022.jpg",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  },
+  {
+    "file": "amenity-sky-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Sky Lounge (25 Ordnance, penthouse level) with lake views",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1652981586465_25_Ordnance_-_Sky_Lounge__3_.jpg",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  },
+  {
+    "file": "amenity-sky-lounge-terrace.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Sky Lounge outdoor terrace with loungers (25 Ordnance)",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1665600983706_25_Ordnance_-_Sky_Lounge.jpg",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  },
+  {
+    "file": "amenity-theatre.jpg",
+    "category": "amenity",
+    "amenity": "theatre",
+    "caption": "Theatre/screening room (11 Ordnance)",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1652981555965_11_Ordnance_-_Theatre_Room.jpg",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  },
+  {
+    "file": "exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Novus tower and retail podium at street level, dusk",
+    "kind": "photo",
+    "image_url": "https://assets.rentsync.com/bentall_green_oak/images/gallery/1152/1665600976250_Novus_-_Hero.jpg",
+    "page_url": "https://www.rentnovus.com/gallery",
+    "credit": "BGO Living / Novus (rentnovus.com)"
+  }
+]

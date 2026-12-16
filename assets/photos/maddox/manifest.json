@@ -1,0 +1,62 @@
+[
+  {
+    "file": "maddox-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "One-bedroom suite bedroom with closet",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/tyndall",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/residential-property-info/files/1152/1759420967328_Tyndall_1BDR_Web_Res-02.jpg"
+  },
+  {
+    "file": "maddox-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with breakfast bar and stainless appliances",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/tyndall",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-suites-section-gallery/files/2304/1793053776415_Tyndall_1BDR_Web_Res-09.jpg"
+  },
+  {
+    "file": "maddox-living-1.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living area open to kitchen",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/tyndall",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-suites-section-gallery/files/2304/1793053873484_Tyndall_1BDR_Web_Res-04.jpg"
+  },
+  {
+    "file": "maddox-amenity-gym-1.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre with moss wall and cardio equipment",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/tyndall",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-amenities-section-gallery/files/2304/1793053915104_Maddox_Tyndall_Web_Res-8.jpg"
+  },
+  {
+    "file": "maddox-amenity-lounge-2.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Ground-floor resident lounge seating",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/tyndall",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/residential-property-info/files/1152/1759418814863_Maddox_Tyndall_Web_Res-3.jpg"
+  },
+  {
+    "file": "maddox-exterior-1.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "135 Tyndall Ave apartment entrance and facade",
+    "kind": "unknown",
+    "page_url": "https://www.fitzrovia.ca/residential/tyndall",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-about-section-gallery/files/2304/1793053655363_135_Tyndall_Apartment_Entrance.png"
+  }
+]

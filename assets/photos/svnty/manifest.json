@@ -1,0 +1,82 @@
+[
+  {
+    "file": "bedroom-unit-808.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Bedroom with floor-to-ceiling windows, Unit 808",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/panels/suites-gallery-photo/files/1777651052859_BGO_-_70_Ordnance_-_Unit_808_-_18.jpg",
+    "page_url": "https://www.rentsvnty.com/suites",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  },
+  {
+    "file": "kitchen-unit-808.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Kitchen with island and integrated appliances, Unit 808",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/panels/suites-gallery-photo/files/1777651015692_BGO_-_70_Ordnance_-_Unit_808_-_6.jpg",
+    "page_url": "https://www.rentsvnty.com/suites",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  },
+  {
+    "file": "living-unit-803.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Open living/dining area with city views, Unit 803",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/images/pages/1152/1777651135373_BGO_-_70_Ordnance_-_Unit_803_-_21.jpg",
+    "page_url": "https://www.rentsvnty.com/suites",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  },
+  {
+    "file": "amenity-fitness.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre (Fitness on SVN, Level 7)",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/panels/amenities-gallery-photo/files/1777647959010_BGO_-_70_Ordnance_-_Amenities_2_-18_-_Edited.jpg",
+    "page_url": "https://www.rentsvnty.com/amenities",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  },
+  {
+    "file": "amenity-skyview-terrace.jpg",
+    "category": "amenity",
+    "amenity": "rooftop terrace",
+    "caption": "Skyview Terrace with lounge seating and fire table, lake views (Level 34)",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/images/pages/1152/1787577760008_SVNTY-13.jpg",
+    "page_url": "https://www.rentsvnty.com/amenities",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  },
+  {
+    "file": "amenity-co-working.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "Co-working lounge with work tables and seating",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/panels/amenities-gallery-photo/files/1777648053683_BGO_-_70_Ordnance_-_Amenities_2_-3.jpg",
+    "page_url": "https://www.rentsvnty.com/amenities",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  },
+  {
+    "file": "amenity-games-room.jpg",
+    "category": "amenity",
+    "amenity": "games room",
+    "caption": "Games room with billiards table",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/panels/amenities-gallery-photo/files/1777648568763_70_Ordnance_Amenities_medium___4_.jpg",
+    "page_url": "https://www.rentsvnty.com/amenities",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  },
+  {
+    "file": "exterior-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering of the SVNTY tower, 70 Ordnance St (file named 'Rendering')",
+    "kind": "rendering",
+    "image_url": "https://s3.amazonaws.com/lws_lift/bgo_svnty/panels/home-about-section/files/1752095508623_1745953573222_Copy_of_Rendering_45_Strachan_v03.jpg",
+    "page_url": "https://www.rentsvnty.com/",
+    "credit": "BGO Living / SVNTY (rentsvnty.com)"
+  }
+]

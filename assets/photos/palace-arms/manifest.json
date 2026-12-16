@@ -1,0 +1,52 @@
+[
+  {
+    "file": "exterior-king-strachan-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering: reconstructed Palace Arms heritage fa\u00e7ade with new tower behind, King St W at Strachan Ave",
+    "kind": "rendering",
+    "image_url": "https://s3.amazonaws.com/lws_lift/greenwin_palacearms/images/pages/1152/1776107512756_Tight_Crop_2026.jpg",
+    "page_url": "https://www.palacearms.ca/",
+    "credit": "Greenwin / Palace Arms (palacearms.ca)"
+  },
+  {
+    "file": "exterior-tower-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering: full tower view above the reconstructed heritage base",
+    "kind": "rendering",
+    "image_url": "https://s3.amazonaws.com/lws_lift/greenwin_palacearms/images/pages/1152/1776109834073_Full_crop_2026.jpg",
+    "page_url": "https://www.palacearms.ca/",
+    "credit": "Greenwin / Palace Arms (palacearms.ca)"
+  },
+  {
+    "file": "exterior-heritage-base-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering: reconstructed heritage fa\u00e7ade and turret at the tower base",
+    "kind": "rendering",
+    "image_url": "https://s3.amazonaws.com/lws_lift/greenwin_palacearms/panels/highlight-boxes/files/1776187126224_Square_2026.jpg",
+    "page_url": "https://www.palacearms.ca/",
+    "credit": "Greenwin / Palace Arms (palacearms.ca)"
+  },
+  {
+    "file": "exterior-greenwin-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering published on Greenwin's Palace Arms page; tower design differs from the 2026 renderings (likely earlier scheme)",
+    "kind": "rendering",
+    "image_url": "https://assets.rentsync.com/greenwin/images/gallery/1152/1759949376259_Palace_Arms_Rendering.jpg",
+    "page_url": "https://greenwin.ca/other/palace-arms-2",
+    "credit": "Greenwin"
+  },
+  {
+    "file": "exterior-original-hotel-photo.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Photo: original 1890 Palace Arms Hotel fa\u00e7ade and 'Palace Arms' signage (pre-redevelopment)",
+    "kind": "photo",
+    "image_url": "https://s3.amazonaws.com/lws_lift/greenwin_palacearms/panels/highlight-boxes/files/1721066368329_Palace_Arms.jpg",
+    "page_url": "https://www.palacearms.ca/",
+    "credit": "Greenwin / Palace Arms (palacearms.ca)"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "elm-ledbury-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Elm - Northwest facing bedroom with city views",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1715690707385_24037-094.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  },
+  {
+    "file": "elm-ledbury-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Elm - Kitchen island with quartz waterfall",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1715690728998_24037-107.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  },
+  {
+    "file": "elm-ledbury-living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Elm - Living room",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1715690736708_24037-111.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  },
+  {
+    "file": "elm-ledbury-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "LIDO penthouse pool",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1794250777068_Ryan_s_edit_-_no_sign__no_yellow_building.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  },
+  {
+    "file": "elm-ledbury-gym.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "The Temple commercial-grade gym",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1729871820586_24077-207.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  },
+  {
+    "file": "elm-ledbury-coworking.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "Co-working space",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1764092481865_25073-7.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  },
+  {
+    "file": "elm-ledbury-pet-spa.jpg",
+    "category": "amenity",
+    "amenity": "pet spa",
+    "caption": "Beauty for the Beast pet spa with washing & grooming equipment",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1729871787250_24077-123.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  },
+  {
+    "file": "elm-ledbury-exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Elm-Ledbury facade",
+    "kind": "unknown",
+    "image_url": "https://assets.rentsync.com/fitzrovia/images/gallery/1152/1786725340133_07__Elm_Ledbury_Low_Res.jpg",
+    "page_url": "https://www.elmledbury.ca/gallery",
+    "credit": "Fitzrovia (Elm-Ledbury)"
+  }
+]

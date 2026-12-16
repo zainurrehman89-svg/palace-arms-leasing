@@ -1,0 +1,72 @@
+[
+  {
+    "file": "kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with breakfast-bar island, living area beyond",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/kingsclubone01.jpg",
+    "page_url": "https://www.trilogyliving.ca/",
+    "credit": "Rhapsody / Trilogy on King (trilogyliving.ca)"
+  },
+  {
+    "file": "living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living area with shelving and window",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/kingsclubone03.jpg",
+    "page_url": "https://www.trilogyliving.ca/",
+    "credit": "Rhapsody / Trilogy on King (trilogyliving.ca)"
+  },
+  {
+    "file": "amenity-fitness.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre (source file labelled 'after - gym')",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/after%20-%20gym.jpg",
+    "page_url": "https://www.trilogyliving.ca/",
+    "credit": "Rhapsody / Trilogy on King (trilogyliving.ca)"
+  },
+  {
+    "file": "amenity-rooftop-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Rooftop infinity pool deck with loungers and city view",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/c00000150524_trilogyonking_pooldeck_0014.jpg",
+    "page_url": "https://www.trilogyliving.ca/",
+    "credit": "Rhapsody / Trilogy on King (trilogyliving.ca)"
+  },
+  {
+    "file": "amenity-co-working.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "Co-working space (source file labelled 'after - coworking space')",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/after%20-%20coworking%20space.jpg",
+    "page_url": "https://www.trilogyliving.ca/",
+    "credit": "Rhapsody / Trilogy on King (trilogyliving.ca)"
+  },
+  {
+    "file": "amenity-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Residents' lounge with bar counter",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/dsc_1981(1).jpg",
+    "page_url": "https://www.trilogyliving.ca/",
+    "credit": "Rhapsody / Trilogy on King (trilogyliving.ca)"
+  },
+  {
+    "file": "exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "1100 King St W towers and retail podium (PetSmart) from King Street at dusk",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/1100%20king_low%20res-8.jpg",
+    "page_url": "https://www.trilogyliving.ca/",
+    "credit": "Rhapsody / Trilogy on King (trilogyliving.ca)"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "livmore-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Model suite bedroom with city view",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/livmore-model-suit-055-1680x1120-1680x1120(1).jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  },
+  {
+    "file": "livmore-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Model suite kitchen with stainless appliances",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/livmore-model-suit-074-2-1680x1120-1680x1120(1).jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  },
+  {
+    "file": "livmore-living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Model suite living room",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/livmore-model-suit-034-2-1-1680x1120-1680x1120(1).jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  },
+  {
+    "file": "livmore-gym.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/livmore-community-47-1680x1120-1680x1120(1).jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  },
+  {
+    "file": "livmore-sky-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Sky lounge",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/skylounge-1680x945(1).jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  },
+  {
+    "file": "livmore-terrace.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Outdoor terrace lounge seating",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/livmore-community-78-1680x1120-1680x1120(1).jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  },
+  {
+    "file": "livmore-dog-run.jpg",
+    "category": "amenity",
+    "amenity": "dog run",
+    "caption": "Outdoor dog run (pet amenity)",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/lbg%20-%20dog%20run.jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  },
+  {
+    "file": "livmore-exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Tower exterior looking up",
+    "kind": "unknown",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1600/s3/2/83880/lbg%20exterior%201.jpg",
+    "page_url": "https://www.gwlraresidential.com/apartments/on/toronto/the-livmore-bay-gerrard/photogallery",
+    "credit": "GWL Realty Advisors Residential (The Livmore)"
+  }
+]

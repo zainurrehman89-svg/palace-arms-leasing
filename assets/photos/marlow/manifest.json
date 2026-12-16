@@ -1,0 +1,82 @@
+[
+  {
+    "file": "marlow-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "View into suite bedroom from living area (Central Tower)",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/marlow",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-suites-section-gallery/files/2304/1785163085301_26050-41.jpg"
+  },
+  {
+    "file": "marlow-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with quartz waterfall island and pendant lights",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/marlow",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-about-section-gallery/files/2304/1785163205651_26050-13.jpg"
+  },
+  {
+    "file": "marlow-bathroom-1.jpg",
+    "category": "bathroom",
+    "amenity": null,
+    "caption": "Suite bathroom with glass shower and matte black fixtures",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/marlow",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-suites-section-gallery/files/2304/1785163117558_26050-73.jpg"
+  },
+  {
+    "file": "marlow-amenity-pool-1.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Indoor pool (LIDO), Block E \u2014 artist's concept",
+    "kind": "rendering",
+    "page_url": "https://www.fitzrovia.ca/residential/marlow",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-about-section-gallery/files/2304/1772234187893_Block_E_-_Indoor_Pool.jpg"
+  },
+  {
+    "file": "marlow-amenity-gym-2.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "'The Temple' fitness centre, Building C \u2014 artist's concept",
+    "kind": "rendering",
+    "page_url": "https://www.marlowlife.ca/amenities",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia_marlow/panels/amenities-collection-items/files/1152/1771521676007_Building_C_-_GYM_CH.jpg"
+  },
+  {
+    "file": "marlow-amenity-spa-3.jpg",
+    "category": "amenity",
+    "amenity": "spa",
+    "caption": "Hammam spa, Block E \u2014 artist's concept",
+    "kind": "rendering",
+    "page_url": "https://www.fitzrovia.ca/residential/marlow",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-amenities-section-gallery/files/2304/1772234542665_Block_E_-_Hamman_Spa.jpg"
+  },
+  {
+    "file": "marlow-amenity-rooftop-4.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Outdoor rooftop pool deck/amenity terrace, Building C \u2014 artist's concept",
+    "kind": "rendering",
+    "page_url": "https://www.fitzrovia.ca/residential/marlow",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-amenities-section-gallery/files/2304/1772234566659_Building_C_-_Outdoor_Amenity_CH.jpg"
+  },
+  {
+    "file": "marlow-exterior-1.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Marlow towers from Dufferin St \u2014 artist's concept",
+    "kind": "rendering",
+    "page_url": "https://www.fitzrovia.ca/residential/marlow",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/residential-property-info/files/1152/1760977156870_23037_CDE_option_1_golden_V3_low-res.jpg"
+  }
+]

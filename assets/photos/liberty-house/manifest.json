@@ -1,0 +1,72 @@
+[
+  {
+    "file": "bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom (model/staged furnishings)",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/dsc_9572(1).jpg",
+    "page_url": "https://www.rentlibertyhouse.ca/",
+    "credit": "Rhapsody / Liberty House (rentlibertyhouse.ca)"
+  },
+  {
+    "file": "living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living area with sofa and window",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/dsc_9496.jpg",
+    "page_url": "https://www.rentlibertyhouse.ca/",
+    "credit": "Rhapsody / Liberty House (rentlibertyhouse.ca)"
+  },
+  {
+    "file": "amenity-fitness.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre with strength racks",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/dsc_0693(1).jpg",
+    "page_url": "https://www.rentlibertyhouse.ca/",
+    "credit": "Rhapsody / Liberty House (rentlibertyhouse.ca)"
+  },
+  {
+    "file": "amenity-rooftop-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Rooftop pool",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/4o4a8894_2.jpg",
+    "page_url": "https://www.rentlibertyhouse.ca/",
+    "credit": "Rhapsody / Liberty House (rentlibertyhouse.ca)"
+  },
+  {
+    "file": "amenity-rooftop-putting-green.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Rooftop terrace putting green",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/dsc05608(1).jpg",
+    "page_url": "https://www.rentlibertyhouse.ca/",
+    "credit": "Rhapsody / Liberty House (rentlibertyhouse.ca)"
+  },
+  {
+    "file": "amenity-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Residents' lounge with fireplace",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/adsc_9966(2).jpg",
+    "page_url": "https://www.rentlibertyhouse.ca/",
+    "credit": "Rhapsody / Liberty House (rentlibertyhouse.ca)"
+  },
+  {
+    "file": "exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Exterior at dusk, Liberty House among Liberty Village towers (file named 'liberty exterior')",
+    "kind": "photo",
+    "image_url": "https://resource.rentcafe.com/image/upload/q_auto,f_jpg,c_limit,w_1600/s3/2/144684/rhapsody_liberty%20exterior_high%20res-12.jpg",
+    "page_url": "https://www.rentlibertyhouse.ca/",
+    "credit": "Rhapsody / Liberty House (rentlibertyhouse.ca)"
+  }
+]

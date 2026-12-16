@@ -1,0 +1,82 @@
+[
+  {
+    "file": "waverley-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom with floor-to-ceiling windows and skyline view",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-suites-section-gallery/files/2304/1759758910876_The_Waverley-_01-21-21-9033.jpg"
+  },
+  {
+    "file": "waverley-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with island and stacked in-suite washer/dryer",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-suites-section-gallery/files/2304/1793053313697_The_Waverley-_01-21-21-9109.jpg"
+  },
+  {
+    "file": "waverley-living-1.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Open-plan suite living area and kitchen",
+    "kind": "photo",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-suites-section-gallery/files/2304/1793053242396_The_Waverley-_01-21-21-9056.jpg"
+  },
+  {
+    "file": "waverley-amenity-pool-1.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Rooftop outdoor pool with CN Tower view",
+    "kind": "unknown",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-about-section-gallery/files/2304/1759757590570_Edited_Pool_.JPG"
+  },
+  {
+    "file": "waverley-amenity-gym-2.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "'The Temple' fitness centre",
+    "kind": "unknown",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-amenities-section-gallery/files/2304/1759758267070_Existing1.jpg"
+  },
+  {
+    "file": "waverley-amenity-co-working-3.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "Glass-walled meeting/co-working rooms",
+    "kind": "unknown",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-about-section-gallery/files/2304/1759757775779_Room_breakout.jpg"
+  },
+  {
+    "file": "waverley-amenity-lounge-4.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Resident lounge with caf\u00e9-style seating",
+    "kind": "unknown",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-amenities-section-gallery/files/2304/1759758319109_Waverley_Amenities--47.jpg"
+  },
+  {
+    "file": "waverley-exterior-1.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Aerial view of Waverley tower at College & Spadina",
+    "kind": "unknown",
+    "page_url": "https://www.fitzrovia.ca/residential/waverley",
+    "credit": "Fitzrovia",
+    "image_url": "https://s3.amazonaws.com/lws_lift/fitzrovia/panels/property-about-section-gallery/files/2304/1759757738698_Waverley-LR.jpg"
+  }
+]

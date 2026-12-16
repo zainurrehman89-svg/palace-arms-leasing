@@ -1,0 +1,82 @@
+[
+  {
+    "file": "bedroom-1bed-model.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Model one-bedroom suite: bedroom with balcony door",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/06/6.-WestHouse_INT_Feature_ModelOneBedroom_Bedroom_June2025-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  },
+  {
+    "file": "kitchen-1bed-model.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Model one-bedroom suite: kitchen with island and integrated fridge",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/06/1.-WestHouse_INT_Feature_ModelOneBedroom_Kitchen_June2025-1-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  },
+  {
+    "file": "living-2bed-model.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Model two-bedroom suite: corner living room with city views",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/06/2.-WestHouse_INT_Feature_ModelTwoBedroom_Living_Jun2025-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  },
+  {
+    "file": "amenity-fitness.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness club (amenity floor)",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/10/1.-WestHouse_INT_Amenity_Gym_Sep2025-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  },
+  {
+    "file": "amenity-rooftop-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Rooftop infinity pool deck with CN Tower/skyline view",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/10/26.-WestHouse_INT_Amenity_PoolDeck_Sep2025-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  },
+  {
+    "file": "amenity-co-working.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "Co-working lounge",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/10/12.-WestHouse_INT_Amenity_CoWorking3_Sep2025-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  },
+  {
+    "file": "amenity-dog-run-lounge.jpg",
+    "category": "amenity",
+    "amenity": "pet lounge",
+    "caption": "Dog run indoor lounge (rooftop dog run)",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/10/28.-WestHouse_INT_Amenity_DogRun_Sep2025-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  },
+  {
+    "file": "exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Building exterior, front (aerial view, Bathurst St)",
+    "kind": "photo",
+    "image_url": "https://cms.westhouse.ca/wp-content/uploads/2025/10/32.-WestHouse_EXT_Amenity_BuidlingExterior7_Sep2025-scaled.jpg",
+    "page_url": "https://westhouse.ca/gallery",
+    "credit": "Hines / West House (westhouse.ca)"
+  }
+]

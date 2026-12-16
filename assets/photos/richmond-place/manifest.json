@@ -1,0 +1,32 @@
+[
+  {
+    "file": "richmond-place-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Studio unit sleeping area (listing for unit 50009a-454); older-style kitchen visible behind",
+    "kind": "unknown",
+    "image_url": "https://ak-let-api-gateway-production.azure-api.net/api/media/marketing/4be4620a-e614-42c1-a8a9-c500ef405b9f/download/1600",
+    "page_url": "https://rent.akelius.com/en/search/canada/detail/50009a-454",
+    "credit": "Akelius Residential (rent.akelius.com)"
+  },
+  {
+    "file": "richmond-place-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Renovated studio kitchen with stainless appliances (listing for unit 50009a-347)",
+    "kind": "unknown",
+    "image_url": "https://ak-let-api-gateway-production.azure-api.net/api/media/marketing/54f59d02-ab2c-4d06-92a0-045fd421f803/download/1600",
+    "page_url": "https://rent.akelius.com/en/search/canada/detail/50009a-347",
+    "credit": "Akelius Residential (rent.akelius.com)"
+  },
+  {
+    "file": "richmond-place-bathroom.jpg",
+    "category": "bathroom",
+    "amenity": null,
+    "caption": "Renovated bathroom with shower (listing for unit 50009a-347)",
+    "kind": "unknown",
+    "image_url": "https://ak-let-api-gateway-production.azure-api.net/api/media/marketing/cd6dd180-94dc-40a6-a693-9c5a7e00afb7/download/1600",
+    "page_url": "https://rent.akelius.com/en/search/canada/detail/50009a-347",
+    "credit": "Akelius Residential (rent.akelius.com)"
+  }
+]

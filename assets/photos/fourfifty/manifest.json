@@ -1,0 +1,92 @@
+[
+  {
+    "file": "fourfifty-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom with upholstered headboard and floor-to-ceiling windows",
+    "kind": "photo",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/THEWELL450DSC_5020-1.jpg"
+  },
+  {
+    "file": "fourfifty-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with island, white Italian cabinetry",
+    "kind": "photo",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/THEWELL450DSC_4878.png"
+  },
+  {
+    "file": "fourfifty-living-1.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living room with city views",
+    "kind": "photo",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/THEWELL450DSC_4467.png"
+  },
+  {
+    "file": "fourfifty-amenity-lounge-1.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "7th-floor amenity lounge with fireplace",
+    "kind": "photo",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/DSC_2481.jpg"
+  },
+  {
+    "file": "fourfifty-amenity-games-room-2.jpg",
+    "category": "amenity",
+    "amenity": "games room",
+    "caption": "Rec Room with foosball table",
+    "kind": "unknown",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/Amenity-Slider-2.jpg"
+  },
+  {
+    "file": "fourfifty-amenity-dining-room-3.jpg",
+    "category": "amenity",
+    "amenity": "dining room",
+    "caption": "Private dining room",
+    "kind": "unknown",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/Amenity-Slider-5.jpg"
+  },
+  {
+    "file": "fourfifty-amenity-co-working-4.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "The Study work lounge with phone booth",
+    "kind": "photo",
+    "page_url": "https://livingatfourfifty.com/amenities",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/DSC_2678.jpg"
+  },
+  {
+    "file": "fourfifty-lobby-1.jpg",
+    "category": "lobby",
+    "amenity": null,
+    "caption": "Concierge lobby with 16 ft ceilings",
+    "kind": "photo",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/THEWELL450DSC_4142.jpg"
+  },
+  {
+    "file": "fourfifty-exterior-1.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "FourFifty The Well tower and podium, Front St W",
+    "kind": "unknown",
+    "page_url": "https://livingatfourfifty.com/",
+    "credit": "FourFifty The Well / Rhapsody Property Management",
+    "image_url": "https://livingatfourfifty.com/wp-content/uploads/450-The-Well-Exterior-001-scaled-e1736960547679.jpg"
+  }
+]

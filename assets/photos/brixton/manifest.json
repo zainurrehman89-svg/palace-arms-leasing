@@ -1,0 +1,82 @@
+[
+  {
+    "file": "brixton-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom with large corner window",
+    "kind": "photo",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/DSC_7437(1).jpg?width=1800&quality=90"
+  },
+  {
+    "file": "brixton-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with island seating, light finish, open to living area",
+    "kind": "photo",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/DSC_7765(3).jpg?width=1800&quality=90"
+  },
+  {
+    "file": "brixton-living-1.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living room with sofa and window wall",
+    "kind": "photo",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/DSC_7168(2).jpg?width=1800&quality=90"
+  },
+  {
+    "file": "brixton-amenity-pool-1.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Outdoor rooftop infinity pool with city view",
+    "kind": "unknown",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/Brixtonpatio-2(1).jpg?width=1800&quality=90"
+  },
+  {
+    "file": "brixton-amenity-gym-2.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre / spin room with bikes",
+    "kind": "photo",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/dsc_1232.jpg?width=1800&quality=90"
+  },
+  {
+    "file": "brixton-amenity-lounge-3.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Fireside lounge",
+    "kind": "photo",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/dsc_1361.jpg?width=1800&quality=90"
+  },
+  {
+    "file": "brixton-amenity-rooftop-4.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Rooftop terrace with lounge seating",
+    "kind": "unknown",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/Brixtonpatio-19.jpg?width=1800&quality=90"
+  },
+  {
+    "file": "brixton-exterior-1.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Building exterior, 410 Dufferin St",
+    "kind": "unknown",
+    "page_url": "https://www.rentcafe.com/apartments/on/toronto/the-brixton0/default.aspx",
+    "credit": "The Brixton / Rhapsody Property Management (RentCafe listing)",
+    "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/144684/The%20Brixton_Web%20Res-01.jpg?width=1800&quality=90"
+  }
+]

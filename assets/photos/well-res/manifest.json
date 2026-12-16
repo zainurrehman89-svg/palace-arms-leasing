@@ -1,0 +1,82 @@
+[
+  {
+    "file": "well-res-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom with window",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/suites/2.jpg"
+  },
+  {
+    "file": "well-res-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with island and bar stools, open to living area",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/suites/1.jpg"
+  },
+  {
+    "file": "well-res-living-1.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living room with balcony door",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/suites/3.jpg"
+  },
+  {
+    "file": "well-res-amenity-gym-1.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre with cardio machines and windows",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/amenity/4.jpg"
+  },
+  {
+    "file": "well-res-amenity-lounge-2.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Resident lounge with fireplace and TV",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/amenity/9.jpg"
+  },
+  {
+    "file": "well-res-amenity-dining-room-3.jpg",
+    "category": "amenity",
+    "amenity": "dining room",
+    "caption": "Private dining room with catering kitchen",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/amenity/8.jpg"
+  },
+  {
+    "file": "well-res-amenity-gym-4.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Spin/fitness studio",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/amenity/5.jpg"
+  },
+  {
+    "file": "well-res-lobby-1.jpg",
+    "category": "lobby",
+    "amenity": null,
+    "caption": "Lobby concierge desk with feature lighting",
+    "kind": "unknown",
+    "page_url": "https://www.rhapsodyliving.ca/community/the-well",
+    "credit": "Rhapsody Property Management (The Residences at The Well)",
+    "image_url": "https://www.rhapsodyliving.ca/img/community/the-well/amenity/2.jpg"
+  }
+]

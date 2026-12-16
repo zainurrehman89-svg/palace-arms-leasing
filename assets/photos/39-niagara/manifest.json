@@ -1,0 +1,72 @@
+[
+  {
+    "file": "bedroom-1bed.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "One-bedroom suite: bedroom (furnishings may be virtually staged)",
+    "kind": "unknown",
+    "image_url": "https://media.minto.com/slideshows/2427/original/39%20Niagara_Rate%20Chart_1%20Bed_Bedroom_935x727.jpg",
+    "page_url": "https://www.mintoapartments.com/gta/Downtown-Toronto-apartment-rentals/39-Niagara/main.html#suites-rates",
+    "credit": "Minto Apartments (mintoapartments.com)"
+  },
+  {
+    "file": "kitchen-1bed.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "One-bedroom suite: kitchen and dining area",
+    "kind": "unknown",
+    "image_url": "https://media.minto.com/slideshows/2427/original/39%20Niagara_Rate%20Chart_1%20Bed_Kitchen_935x727.jpg",
+    "page_url": "https://www.mintoapartments.com/gta/Downtown-Toronto-apartment-rentals/39-Niagara/main.html#suites-rates",
+    "credit": "Minto Apartments (mintoapartments.com)"
+  },
+  {
+    "file": "living-1bed.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "One-bedroom suite: living room",
+    "kind": "unknown",
+    "image_url": "https://media.minto.com/slideshows/2427/original/39%20Niagara_Rate%20Chart_1%20Bed_Living%20Room_935x727.jpg",
+    "page_url": "https://www.mintoapartments.com/gta/Downtown-Toronto-apartment-rentals/39-Niagara/main.html#suites-rates",
+    "credit": "Minto Apartments (mintoapartments.com)"
+  },
+  {
+    "file": "amenity-fitness.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre",
+    "kind": "photo",
+    "image_url": "https://media.minto.com/slideshows/3071/original/39%20Niagara_Fitness%20Centre1_Premium_Amenities%20slideshow_1075x562.jpg",
+    "page_url": "https://www.mintoapartments.com/gta/Downtown-Toronto-apartment-rentals/39-Niagara/main.html#amenities",
+    "credit": "Minto Apartments (mintoapartments.com)"
+  },
+  {
+    "file": "amenity-rooftop-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Rooftop pool and lounge deck",
+    "kind": "photo",
+    "image_url": "https://media.minto.com/slideshows/3071/original/39%20Niagara_Pool1_Premium_Amenities%20slideshow_1075x562.jpg",
+    "page_url": "https://www.mintoapartments.com/gta/Downtown-Toronto-apartment-rentals/39-Niagara/main.html#amenities",
+    "credit": "Minto Apartments (mintoapartments.com)"
+  },
+  {
+    "file": "amenity-rooftop-terrace.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Rooftop terrace with dining tables and skyline view",
+    "kind": "photo",
+    "image_url": "https://media.minto.com/slideshows/3071/original/39%20Niagara_Rooftop%20Terrace_Premium_Amenities%20slideshow_1075x562.jpg",
+    "page_url": "https://www.mintoapartments.com/gta/Downtown-Toronto-apartment-rentals/39-Niagara/main.html#amenities",
+    "credit": "Minto Apartments (mintoapartments.com)"
+  },
+  {
+    "file": "amenity-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Residents' lounge",
+    "kind": "photo",
+    "image_url": "https://media.minto.com/slideshows/3071/original/39%20Niagara_Lounge_Premium_Amenities%20slideshow_1075x562.jpg",
+    "page_url": "https://www.mintoapartments.com/gta/Downtown-Toronto-apartment-rentals/39-Niagara/main.html#amenities",
+    "credit": "Minto Apartments (mintoapartments.com)"
+  }
+]

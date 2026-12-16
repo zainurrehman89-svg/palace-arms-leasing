@@ -1,0 +1,82 @@
+[
+  {
+    "file": "maple-house-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Model suite bedroom",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/Model-Suite-x12.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  },
+  {
+    "file": "maple-house-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Model suite kitchen",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/Model-Suite-2.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  },
+  {
+    "file": "maple-house-living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Model suite living room",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/Model-Suite-4.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  },
+  {
+    "file": "maple-house-gym.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Club APEX gym, weights area",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/22-Club-Apex-Weights.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  },
+  {
+    "file": "maple-house-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Outdoor pool",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/29-Outdoor-Pool.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  },
+  {
+    "file": "maple-house-terrace.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "East terrace",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/07-East-Terrace.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  },
+  {
+    "file": "maple-house-coworking.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "The Node co-working space",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/23-The-Node.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  },
+  {
+    "file": "maple-house-exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Building exterior",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/34-maple-house-outside-view.jpg",
+    "page_url": "https://triconliving.com/apartment/maple-house/",
+    "credit": "Tricon Living (Maple House)"
+  }
+]

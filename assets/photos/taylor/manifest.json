@@ -1,0 +1,82 @@
+[
+  {
+    "file": "taylor-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Model suite bedroom with corner windows",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/027_The_Taylor_Mode_Suite_01/027_The_Taylor_Mode_Suite_01.jpg"
+  },
+  {
+    "file": "taylor-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Model suite kitchen with island seating",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/011_The_Taylor_Mode_Suite_01/011_The_Taylor_Mode_Suite_01.jpg"
+  },
+  {
+    "file": "taylor-living-1.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Model suite living area with floor-to-ceiling windows",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/010_The_Taylor_Mode_Suite_01/010_The_Taylor_Mode_Suite_01.jpg"
+  },
+  {
+    "file": "taylor-amenity-gym-1.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Club Apex fitness centre with turf strip and weights",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/7.-20230829-34_Club-Apex/7.-20230829-34_Club-Apex.jpg"
+  },
+  {
+    "file": "taylor-amenity-pool-2.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "The Cove rooftop pool deck",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/6.-20230829-28_The-Cove/6.-20230829-28_The-Cove.jpg"
+  },
+  {
+    "file": "taylor-amenity-pet-spa-3.jpg",
+    "category": "amenity",
+    "amenity": "pet spa",
+    "caption": "Pet spa with grooming station",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/23.-20230829-10_Pet-Spa/23.-20230829-10_Pet-Spa.jpg"
+  },
+  {
+    "file": "taylor-amenity-lounge-4.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Resident lounge with city views",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/19.-20230829-13_Resident-Lounge/19.-20230829-13_Resident-Lounge.jpg"
+  },
+  {
+    "file": "taylor-exterior-1.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Aerial view of The Taylor tower with rooftop pool",
+    "kind": "photo",
+    "page_url": "https://triconliving.com/apartment/the-taylor/",
+    "credit": "Tricon Residential (The Taylor)",
+    "image_url": "https://res.cloudinary.com/triconresidential/images/c_limit,w_1600/f_auto,q_auto/website_uploads/2.-20230829-23_Aerial/2.-20230829-23_Aerial.jpg"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "selby-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom",
+    "kind": "unknown",
+    "image_url": "https://images.rentals.ca/property-pictures/large/toronto-on/306325/apartment-2239864263.jpg",
+    "page_url": "https://rentals.ca/toronto/25-selby-street-1",
+    "credit": "Rentals.ca listing (The Selby / Tricon)"
+  },
+  {
+    "file": "selby-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with island",
+    "kind": "unknown",
+    "image_url": "https://images.rentals.ca/property-pictures/large/toronto-on/306325/apartment-2239864260.jpg",
+    "page_url": "https://rentals.ca/toronto/25-selby-street-1",
+    "credit": "Rentals.ca listing (The Selby / Tricon)"
+  },
+  {
+    "file": "selby-living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living room open to kitchen",
+    "kind": "unknown",
+    "image_url": "https://images.rentals.ca/property-pictures/large/toronto-on/306325/apartment-2239864259.jpg",
+    "page_url": "https://rentals.ca/toronto/25-selby-street-1",
+    "credit": "Rentals.ca listing (The Selby / Tricon)"
+  },
+  {
+    "file": "selby-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Outdoor pool deck",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/2-20240128-The-Selby-Amenity-Pool-Deck-14.jpg",
+    "page_url": "https://triconliving.com/apartment/the-selby/",
+    "credit": "Tricon Living (The Selby)"
+  },
+  {
+    "file": "selby-gym.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Spin studio",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/7-20240221-The-Selby-Amenity-Spin-Studio-9.jpg",
+    "page_url": "https://triconliving.com/apartment/the-selby/",
+    "credit": "Tricon Living (The Selby)"
+  },
+  {
+    "file": "selby-terrace.jpg",
+    "category": "amenity",
+    "amenity": "rooftop",
+    "caption": "Rooftop terrace with BBQ",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/6-20240128-The-Selby-Amenity-Rooftop-Terrace-with-BBQ.jpg",
+    "page_url": "https://triconliving.com/apartment/the-selby/",
+    "credit": "Tricon Living (The Selby)"
+  },
+  {
+    "file": "selby-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "The Study resident lounge",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/1-20240128-The-Selby-Amenity-The-Study-9.jpg",
+    "page_url": "https://triconliving.com/apartment/the-selby/",
+    "credit": "Tricon Living (The Selby)"
+  },
+  {
+    "file": "selby-exterior.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Tower exterior",
+    "kind": "unknown",
+    "image_url": "https://triconhomes.com/wp-content/uploads/1-20190521-The-Selby-Exterior-General-10.jpg",
+    "page_url": "https://triconliving.com/apartment/the-selby/",
+    "credit": "Tricon Living (The Selby)"
+  }
+]

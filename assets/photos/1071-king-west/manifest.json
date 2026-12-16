@@ -1,0 +1,32 @@
+[
+  {
+    "file": "exterior-flatiron-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering: 17-storey red-brick flatiron tower viewed along King St W",
+    "kind": "rendering",
+    "image_url": "https://cdn.skyrisecities.com/sites/default/files/images/projects/40226/40226-176544.jpg",
+    "page_url": "https://urbantoronto.ca/database/projects/1071-king-west.40226",
+    "credit": "UrbanToronto (developer rendering; Hullmark / First Capital / Woodbourne)"
+  },
+  {
+    "file": "exterior-street-retail-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering: King St W frontage with ground-floor retail and new park (Secchi Smith)",
+    "kind": "rendering",
+    "image_url": "https://cdn.sanity.io/images/j63c98f8/production/0d342f08b046cbc12189bfaebccde9530d3bf400-5000x3333.jpg?w=2400&q=85",
+    "page_url": "https://www.hullmark.ca/properties/1071-king-street-west",
+    "credit": "Hullmark (rendering by Secchi Smith)"
+  },
+  {
+    "file": "exterior-park-terrace-rendering.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Rendering: ground-level park/terrace beside the building, rail-corridor side (Secchi Smith)",
+    "kind": "rendering",
+    "image_url": "https://cdn.sanity.io/images/j63c98f8/production/fd479009ca0b5ce12e8bd1cb2817653dd9521603-4000x4000.jpg?w=2400&q=85",
+    "page_url": "https://www.hullmark.ca/properties/1071-king-street-west",
+    "credit": "Hullmark (rendering by Secchi Smith)"
+  }
+]

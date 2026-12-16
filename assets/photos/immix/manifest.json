@@ -1,0 +1,72 @@
+[
+  {
+    "file": "immix-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom",
+    "kind": "unknown",
+    "image_url": "https://quadrealresidential.com/wp-content/uploads/2025/11/AL3A4060.jpg",
+    "page_url": "https://quadrealresidential.com/toronto/immix/",
+    "credit": "QuadReal Residential (IMMIX)"
+  },
+  {
+    "file": "immix-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen",
+    "kind": "unknown",
+    "image_url": "https://quadrealresidential.com/wp-content/uploads/2025/11/AL3A4020-1.jpg",
+    "page_url": "https://quadrealresidential.com/toronto/immix/",
+    "credit": "QuadReal Residential (IMMIX)"
+  },
+  {
+    "file": "immix-living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living area",
+    "kind": "unknown",
+    "image_url": "https://quadrealresidential.com/wp-content/uploads/2025/11/AL3A4190-scaled.jpg",
+    "page_url": "https://quadrealresidential.com/toronto/immix/",
+    "credit": "QuadReal Residential (IMMIX)"
+  },
+  {
+    "file": "immix-gym.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Fitness centre",
+    "kind": "unknown",
+    "image_url": "https://quadrealresidential.com/wp-content/uploads/2025/11/480-Yonge-St-40.jpg",
+    "page_url": "https://quadrealresidential.com/toronto/immix/",
+    "credit": "QuadReal Residential (IMMIX)"
+  },
+  {
+    "file": "immix-pool.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Pool",
+    "kind": "unknown",
+    "image_url": "https://quadrealresidential.com/wp-content/uploads/2025/11/480-Yonge-St-60-1.jpg",
+    "page_url": "https://quadrealresidential.com/toronto/immix/",
+    "credit": "QuadReal Residential (IMMIX)"
+  },
+  {
+    "file": "immix-lounge.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Resident lounge",
+    "kind": "unknown",
+    "image_url": "https://quadrealresidential.com/wp-content/uploads/2025/11/480-Yonge-St-20.jpg",
+    "page_url": "https://quadrealresidential.com/toronto/immix/",
+    "credit": "QuadReal Residential (IMMIX)"
+  },
+  {
+    "file": "immix-coworking.jpg",
+    "category": "amenity",
+    "amenity": "co-working",
+    "caption": "Work/meeting lounge",
+    "kind": "unknown",
+    "image_url": "https://quadrealresidential.com/wp-content/uploads/2025/11/480-Yonge-St-29.jpg",
+    "page_url": "https://quadrealresidential.com/toronto/immix/",
+    "credit": "QuadReal Residential (IMMIX)"
+  }
+]

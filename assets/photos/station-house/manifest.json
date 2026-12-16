@@ -1,0 +1,92 @@
+[
+  {
+    "file": "station-house-bedroom-1.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Station I (Block A) Suite 321 bedroom",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-one-suites-gallery/files/1152/1777040483539_BlockA_Suite321_Bedroom.jpg"
+  },
+  {
+    "file": "station-house-kitchen-1.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Station I (Block A) Suite 321 kitchen and living area",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-one-suites-gallery/files/1152/1777040473716_BlockA_Suite321_Kitchen-Living.jpg"
+  },
+  {
+    "file": "station-house-bathroom-1.jpg",
+    "category": "bathroom",
+    "amenity": null,
+    "caption": "Station I (Block A) Suite 321 bathroom with tub/shower",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-one-suites-gallery/files/1152/1777040519262_BlockA_Suite321_Bathroom.jpg"
+  },
+  {
+    "file": "station-house-amenity-pool-1.jpg",
+    "category": "amenity",
+    "amenity": "pool",
+    "caption": "Station I outdoor pool deck",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-one-gallery-items/files/1152/1779307255219_Pool.jpg"
+  },
+  {
+    "file": "station-house-amenity-gym-2.jpg",
+    "category": "amenity",
+    "amenity": "gym",
+    "caption": "Station I level-2 fitness centre",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-one-gallery-items/files/1152/1778539835639_Hazelview_Int_Level-2-Gym_v02.jpg"
+  },
+  {
+    "file": "station-house-amenity-lounge-3.jpg",
+    "category": "amenity",
+    "amenity": "lounge",
+    "caption": "Station I garden lounge",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-one-gallery-items/files/1152/1777991946409_Garden_Lounge_Single.jpg"
+  },
+  {
+    "file": "station-house-amenity-spa-4.jpg",
+    "category": "amenity",
+    "amenity": "spa",
+    "caption": "Station II outdoor Nordic spa (hot/cold pools)",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-two",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-two-gallery-items/files/1152/1773693658714_NORDCSPA.jpg"
+  },
+  {
+    "file": "station-house-lobby-1.jpg",
+    "category": "lobby",
+    "amenity": null,
+    "caption": "Station I (Block A) lobby",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-one-gallery-items/files/1152/1775860727201_HazelView_BlockA_Lobby.jpg"
+  },
+  {
+    "file": "station-house-exterior-1.jpg",
+    "category": "exterior",
+    "amenity": null,
+    "caption": "Block A street view facing west, Bloor & Dufferin",
+    "kind": "unknown",
+    "page_url": "https://www.stationhouserentals.com/suites/station-one",
+    "credit": "Hazelview Properties (Station House on Bloor)",
+    "image_url": "https://s3.amazonaws.com/lws_lift/hazelview_stationhouse/panels/station-building-section/files/768/1776214199292_Block_A_Street_View_Facing_West.jpg"
+  }
+]

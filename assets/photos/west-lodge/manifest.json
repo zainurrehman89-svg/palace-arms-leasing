@@ -1,0 +1,32 @@
+[
+  {
+    "file": "west-lodge-bedroom.jpg",
+    "category": "bedroom",
+    "amenity": null,
+    "caption": "Suite bedroom (furnished; staging status not stated)",
+    "kind": "unknown",
+    "image_url": "https://s3.amazonaws.com/lws_lift/morguard_invest/images/gallery/1152/1666151463662_Bedroom_final.jpg",
+    "page_url": "https://www.morguardliving.ca/residential/103-west-lodge",
+    "credit": "Morguard (morguardliving.ca)"
+  },
+  {
+    "file": "west-lodge-kitchen.jpg",
+    "category": "kitchen",
+    "amenity": null,
+    "caption": "Suite kitchen with dining area (filename suffix \"_VS\" suggests virtual staging)",
+    "kind": "unknown",
+    "image_url": "https://s3.amazonaws.com/lws_lift/morguard_invest/images/gallery/1152/1666151241510_Living_2_VS.jpg",
+    "page_url": "https://www.morguardliving.ca/residential/103-west-lodge",
+    "credit": "Morguard (morguardliving.ca)"
+  },
+  {
+    "file": "west-lodge-living.jpg",
+    "category": "living",
+    "amenity": null,
+    "caption": "Suite living room (filename suffix \"_VS\" suggests virtual staging)",
+    "kind": "unknown",
+    "image_url": "https://s3.amazonaws.com/lws_lift/morguard_invest/images/gallery/1152/1666195274721_Living_VS.jpg",
+    "page_url": "https://www.morguardliving.ca/residential/103-west-lodge",
+    "credit": "Morguard (morguardliving.ca)"
+  }
+]
